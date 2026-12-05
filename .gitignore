@@ -1,18 +1,23 @@
-# Virtual environment
+# Virtual environments & secrets
 venv/
+.venv/
 env/
-.env/
+.env
+*.env
 
-# Datasets and recorded media
+# Datasets, recorded media, and generated reports
 focus_data.csv
 *.csv
 recorded_videos/
+reports/
 
-# Machine learning model artifacts
+# Machine learning model artifacts (track only baseline v1.0 models)
 *.pkl
 *.h5
 *.joblib
 *.onnx
+!RandomForest/Random_forest_focus_model.pkl
+!XGBOOST/XGBoost_focus_model.pkl
 
 # Document files
 *.docx

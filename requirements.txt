@@ -1,0 +1,11 @@
+# AI-Powered Productivity Tracker - Day 0 Pinned Dependencies (Python 3.10.11)
+mediapipe==0.10.18
+opencv-python==4.11.0.86
+scikit-learn==1.7.2
+xgboost==3.2.0
+joblib==1.5.3
+numpy==1.26.4
+pandas==2.3.3
+protobuf==4.25.8
+matplotlib==3.10.8
+ipykernel==7.2.0
